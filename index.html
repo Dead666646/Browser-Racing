@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Гонки — Вид сверху</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+
+        <div id="hud">
+            <div class="hud-item">
+                <span class="hud-label">Счёт:</span>
+                <span id="score">0</span>
+            </div>
+            <div class="hud-item">
+                <span class="hud-label">Скорость:</span>
+                <span id="speed">0</span> км/ч
+            </div>
+            <div class="hud-item">
+                <span class="hud-label">Рекорд:</span>
+                <span id="highscore">0</span>
+            </div>
+        </div>
+
+        <div id="start-screen" class="overlay">
+            <h1>🏎️ ГОНКИ</h1>
+            <p>Уворачивайся от машин!</p>
+            <p class="controls">⬆️ ⬇️ — газ / тормоз<br>⬅️ ➡️ — влево / вправо</p>
+            <button id="startBtn">СТАРТ</button>
+        </div>
+
+        <div id="gameover-screen" class="overlay hidden">
+            <h1>💥 АВАРИЯ!</h1>
+            <p>Ваш счёт: <span id="final-score">0</span></p>
+            <button id="restartBtn">ЗАНОВО</button>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
